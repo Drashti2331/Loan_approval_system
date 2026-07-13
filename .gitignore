@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+
+# Generated model artifacts (regenerate via the Train Model page or utils/model.py)
+models/*.pkl
+
+.DS_Store
+.streamlit/
